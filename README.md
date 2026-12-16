@@ -65,10 +65,9 @@ Olá! Sou <strong>Thallys Yon</strong>, desenvolvedor focado no ecossistema .NET
 
 ### 🔥 Atividade e Estatísticas
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thallysYon&theme=tokyo-night&hide_border=true&area=true" />
-
 <p>
-  <img height="160em" src="https://streak-stats.demolab.com/?user=thallysYon&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=thallysYon&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="160" src="https://streak-stats.demolab.com/?user=thallysYon&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
 </p>
 
 ---
