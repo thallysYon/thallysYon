@@ -76,7 +76,7 @@ Olá! Sou <strong>Thallys Yon</strong>, desenvolvedor focado no ecossistema .NET
 
 <p>
 📧 <strong>Email:</strong> thallysyon@hotmail.com <br>
-🔗 <strong>LinkedIn:</strong> https://www.linkedin.com/in/thallys-souza-39826119b/
+🔗 <strong>LinkedIn:</strong> https://www.linkedin.com/in/thallysyon/
 </p>
 
 ---
